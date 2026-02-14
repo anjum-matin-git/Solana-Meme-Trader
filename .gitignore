@@ -1,0 +1,52 @@
+# ============================================================
+# Solana Meme Trader - Git Ignore
+# ============================================================
+
+# -------------------- Environment --------------------
+.env
+.env.local
+.env.*.local
+
+# -------------------- Dependencies --------------------
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# -------------------- Data (too large for git) --------------------
+data/predictions/
+data/training/
+data/coingecko/
+data/models/
+data/storage/
+data/collectors/
+data/paper_trading
+data/paper_trading_93/
+data/*.json
+
+# -------------------- Logs --------------------
+logs/
+*.log
+
+# -------------------- Archive --------------------
+archive/
+old_files/
+
+# -------------------- OS --------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# -------------------- IDE --------------------
+.vscode/
+.idea/
+*.code-workspace
+
+# -------------------- Build / Cache --------------------
+.cache/
+*.cache
+dist/
+build/
+*~

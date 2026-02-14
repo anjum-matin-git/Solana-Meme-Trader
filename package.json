@@ -1,0 +1,23 @@
+{
+  "name": "alan-brain-v4",
+  "version": "4.0.0",
+  "description": "ML-powered Solana memecoin trading system with real-time token discovery and 98-feature XGBoost prediction pipeline",
+  "main": "src/core/paper_trader.js",
+  "scripts": {
+    "start": "node src/core/paper_trader.js",
+    "verify": "python3 src/ml/evaluation/verify.py",
+    "train": "python3 src/ml/training/trainer.py",
+    "cycle": "./scripts/run_cycle.sh",
+    "stop": "pkill -f 'paper_trader.js|run_cycle.sh' || true",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["solana", "memecoin", "trading", "machine-learning", "xgboost"],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "node-fetch": "^2.7.0",
+    "ws": "^8.19.0"
+  }
+}
